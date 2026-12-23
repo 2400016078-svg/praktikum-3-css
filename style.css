@@ -1,0 +1,254 @@
+/* === Palet Warna ===
+   Primary:    #2c3e50
+   Secondary:  #3498db
+   Accent:     #e74c3c
+   Text:       #333333
+   Background: #f8f9fa
+*/
+
+/* === CSS Reset === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f8f9fa;
+}
+
+/* === Header === */
+header {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 20px 40px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* === Navigasi === */
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #34495e;
+    color: #ffffff;
+}
+
+/* === Main Content === */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* === Section === */
+section {
+    background-color: #ffffff;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #2c3e50;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #3498db;
+}
+
+section p {
+    margin-bottom: 12px;
+    color: #555555;
+}
+
+/* === Gambar Profil === */
+figure {
+    text-align: center;
+    margin: 20px 0;
+}
+
+figure img {
+    border-radius: 50%;
+    border: 4px solid #3498db;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
+figcaption {
+    font-style: italic;
+    color: #7f8c8d;
+    margin-top: 8px;
+    font-size: 0.9rem;
+}
+
+/* === List === */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+/* === Link === */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #8e44ad;
+}
+
+/* === Tabel === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+    color: #2c3e50;
+}
+
+thead {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+    background-color: #e8f4fd;
+}
+
+tfoot {
+    background-color: #ecf0f1;
+    font-weight: bold;
+}
+
+/* === Footer === */
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: #bdc3c7;
+}
+
+/* === Sidebar === */
+aside {
+    background-color: #eaf2f8;
+    padding: 20px;
+    border-left: 4px solid #3498db;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+aside h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* === Form === */
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* === Selector tambahan (class, id, pseudo-element) === */
+nav ul li a.aktif {
+    background-color: #e74c3c;
+}
+
+#nama-situs {
+    letter-spacing: 1px;
+}
+
+.pembuka::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}

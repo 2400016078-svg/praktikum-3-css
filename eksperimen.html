@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksperimen CSS Specificity</title>
+    <style>
+        /* Eksperimen 1: Element vs Class vs ID */
+        p { color: blue; }
+        .teks-merah { color: red; }
+        #teks-spesial { color: green; }
+
+        /* Eksperimen 2: Combinators */
+        .container p { font-style: italic; }
+        .container > p { font-weight: bold; }
+
+        /* Eksperimen 3: Pseudo-class */
+        .daftar li:first-child { background-color: #ffffcc; }
+        .daftar li:last-child { background-color: #ccffcc; }
+        .daftar li:nth-child(even) { color: #e74c3c; }
+
+        /* Eksperimen 4: Pseudo-element */
+        .judul::before { content: "🔹 "; }
+        .judul::after { content: " 🔹"; }
+        .paragraf::first-letter {
+            font-size: 2em;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        /* Eksperimen tambahan (Langkah 3) */
+        p.teks-merah { color: purple; }
+    </style>
+</head>
+<body>
+    <h2>Eksperimen 1: Specificity</h2>
+    <p>Paragraf biasa (element selector → biru)</p>
+    <p class="teks-merah">Paragraf dengan class (class selector → merah)</p>
+    <p class="teks-merah" id="teks-spesial">Paragraf dengan class DAN id (id menang → hijau)</p>
+
+    <hr>
+
+    <h2>Eksperimen 2: Combinator Selectors</h2>
+    <div class="container">
+        <p>Anak langsung container (child + descendant → bold italic)</p>
+        <div>
+            <p>Keturunan tidak langsung (descendant saja → italic tanpa bold)</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2>Eksperimen 3: Pseudo-class</h2>
+    <ul class="daftar">
+        <li>Item pertama (first-child → kuning)</li>
+        <li>Item kedua (even → merah)</li>
+        <li>Item ketiga</li>
+        <li>Item keempat (even → merah)</li>
+        <li>Item kelima (last-child → hijau)</li>
+    </ul>
+
+    <hr>
+
+    <h2 class="judul">Eksperimen 4: Pseudo-element</h2>
+    <p class="paragraf">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+</body>
+</html>
